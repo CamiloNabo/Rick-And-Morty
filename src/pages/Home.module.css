@@ -1,0 +1,120 @@
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+}
+
+.hero {
+  padding: 4rem 0;
+  max-width: 620px;
+  animation: fadeInUp 0.5s ease both;
+}
+
+.subtitle {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 0.75rem;
+}
+
+.title {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+  color: var(--color-text);
+}
+
+.amp {
+  color: var(--color-primary);
+}
+
+.description {
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.btnPrimary,
+.btnSecondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.75rem;
+  border-radius: 50px;
+  font-weight: 800;
+  font-size: 1rem;
+  transition: var(--transition);
+  border: none;
+}
+
+.btnPrimary {
+  background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
+  color: #0a0e1a;
+  box-shadow: 0 4px 20px rgba(0, 212, 170, 0.3);
+}
+
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 28px rgba(0, 212, 170, 0.5);
+}
+
+.btnSecondary {
+  background: transparent;
+  color: var(--color-text);
+  border: 2px solid var(--color-border) !important;
+}
+
+.btnSecondary:hover {
+  border-color: var(--color-primary) !important;
+  color: var(--color-primary);
+}
+
+/* Species */
+.species {
+  margin-top: 1rem;
+}
+
+.sectionTitle {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--color-text);
+}
+
+.speciesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.speciesChip {
+  padding: 0.5rem 1.25rem;
+  border-radius: 50px;
+  border: 1px solid var(--color-border);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+  background: var(--color-card);
+  transition: var(--transition);
+}
+
+.speciesChip:hover {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+  background: rgba(0, 212, 170, 0.08);
+}
+
+@media (max-width: 480px) {
+  .hero { padding: 2rem 0; }
+  .btnPrimary, .btnSecondary { width: 100%; justify-content: center; }
+}
